@@ -1,0 +1,185 @@
+body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #F9FAFB;
+    }
+
+    .support-title {
+      font-size: 38px;
+      font-weight: 600;
+      color: #014423;
+    }
+    .support-description {
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 400;
+    }
+    .contact-form .form-control {
+      margin-bottom: 15px;
+    }
+    .send-button {
+      background-color: #FF9500;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      font-weight: 600;
+    }
+    .contact-form .form-control:focus {
+  border-color: #0A9446;
+  box-shadow: 0 0 0 0.2rem rgba(10, 148, 70, 0.25);
+}
+
+    .info-block {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .social-icons i {
+      font-size: 20px;
+      margin-right: 15px;
+      color: #333;
+    }
+    label {
+      font-weight: 500;
+      margin-bottom: 5px;
+      color: #014423;
+    }
+
+        .faq-title {
+      font-size: 38px;
+      font-weight: 600;
+      color: #014423;
+    }
+    .faq-item {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 30px;
+      margin-bottom: 15px;
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .faq-item.active {
+      border-color: #0A9446;
+    }
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .faq-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #0A9446;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+    }
+    .faq-item.active .faq-icon {
+      background-color: #fff;
+      color: #0A9446;
+      border: 2px solid #0A9446;
+    }
+    .faq-answer {
+      margin-top: 15px;
+      display: none;
+      color: #333;
+    }
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-icon i {
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon i {
+  transform: rotate(90deg); /* flèche vers le bas */
+}
+
+/*chat en direct*/
+#chat-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  font-family: sans-serif;
+  width: 60px; /* largeur égale à l'icône */
+  height: 60px; /* hauteur égale à l'icône */
+}
+
+/* Icône du chat */
+#chat-icon {
+  background-color: #009640;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  padding: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 10; /* Au-dessus de la boîte */
+}
+
+#chat-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Boîte de chat positionnée au-dessus de l'icône */
+#chat-box {
+  position: absolute;
+  bottom: 70px; /* Place la boîte juste au-dessus de l'icône */
+  right: 0;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 320px;
+  display: none; /* Cachée par défaut */
+  z-index: 5;
+}
+
+/* Affichage visible */
+#chat-box.active {
+  display: block;
+}
+
+.chat-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.chat-avatar {
+  width: 65px;
+  height: 65px;
+  
+}
+
+.chat-message h4 {
+  font-size: 14px;
+  color: #009640;
+  margin: 0;
+  font-weight: 600;
+}
+
+.chat-message p {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.chat-button {
+  margin-top: 10px;
+  background-color: #009640;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+ 

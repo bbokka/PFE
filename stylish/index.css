@@ -1,0 +1,522 @@
+body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #F9FAFB;
+    }
+
+    .header-section {
+      padding: 60px 0;
+    }
+
+    .header-title {
+      font-size: 84px;
+      font-weight: 700;
+      color: #014423;
+    }
+
+    .header-paragraph {
+      font-size: 20px;
+      line-height: 29px;
+      font-weight: 400;
+      margin-top: 20px;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      background-color: #FF9500;
+      color: white;
+      padding: 12px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    .cta-button:hover {
+      background-color: #e68400;
+    }
+
+
+.transition-image img {
+  width: 100%;
+ 
+}
+
+ .section-cours {
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .section-cours h2 {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 40px;
+  }
+
+  .filter-buttons .btn {
+    font-size: 12px;
+    font-weight: 400;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 5px;
+    width: 123px;
+    height:34px ;
+  }
+  
+  .btn-all {
+    background-color: #0A9446;
+    color: white;
+    border: none;
+  }
+
+  .btn-filter {
+    background-color: white;
+    color: black;
+    border: 1px solid #DB8C3F;
+  }
+  
+ 
+.btn-all:hover {
+    background-color: #0A9446;
+    color: white;
+    border: none;
+  }
+.btn-filter:hover {
+  background-color: white; /* garde la couleur de base pour .btn-filter */
+  color: black;
+  border: 1px solid #DB8C3F;
+}
+
+
+
+
+  .course-card {
+ padding: 20px;
+  text-align: left;
+  border-bottom-left-radius: 14px;
+   border-bottom-right-radius:14px ;
+  background-color: #fff; /* optionnel, blanc pour bien voir l’arrondi */
+  width:300px ;
+   box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* optionnel, pour un léger relief */
+  
+}
+
+   
+
+  .text-14 {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 4px;
+  }
+
+  .text-10 {
+    font-size: 10px;
+    font-weight: 400;
+    margin-bottom: 4px;
+  }
+
+  .title-15 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #0A9446;
+  }
+
+  .paragraph-14 {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 160%;
+    color: #353434; /* optionnel */
+  }
+ 
+ .bottom-course {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* ou start/center selon besoin */
+   
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+  .bottom-course img {
+    width: 80px;
+    height: auto;
+  }
+
+  .bottom-course .number {
+    font-size: 14px;
+    font-weight:200;
+    margin-right: 20px;
+  }
+
+  .btn-voir {
+    background-color: #FF9500;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+  }
+
+  .btn-voir:hover {
+    background-color: #e08600;
+  }
+ 
+
+  .section-title {
+  font-size: 45px;
+  font-weight: 700;
+  color: #014423;
+   
+  
+}
+
+.section-subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  color: #333931;
+   
+}
+
+.benefit-box {
+  display: flex;
+  align-items: flex-start;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  gap: 15px;
+  max-width: 291.5px;
+  max-height: 164px;
+}
+
+.benefit-icon i {
+  color: #0A9446;
+  font-size: 24px;
+  margin-top: 5px;
+}
+
+.benefit-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+   
+}
+
+.benefit-text {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 160%;
+  margin: 0;
+  color: #4D5756;
+   
+}
+
+ 
+
+.about-label {
+  font-size: 18px;
+  font-weight: 400;
+  color: #F29233;
+  margin-bottom: 10px;
+   
+}
+
+.about-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #014423;
+  margin-bottom: 20px;
+}
+
+.about-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 32px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.feature-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0A9446;
+  margin-bottom: 5px;
+}
+
+.feature-text {
+  font-size: 17px;
+  font-weight: 400;
+  color: #444;
+}
+
+.btn-commencer {
+  background-color: #F29233;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.btn-commencer:hover {
+  background-color: #e4821e;
+  color: white;
+}
+
+.section-stats {
+  padding: 80px 0;
+  background-color: #F9F9F9;
+}
+
+.stats-title {
+  font-size: 52px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color:#014423;
+   
+}
+
+.stats-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 50px;
+  max-width: 572px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.stat-box {
+ 
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.stat-box.bordered {
+  border: 2px solid #014423;
+  
+}
+
+.stat-number {
+  width: 50px;
+  height: 50px;
+ 
+   
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  font-weight: 500;
+  color: #014423;
+  margin-bottom: 20px;
+   
+}
+
+.stat-heading {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color:#014423;
+   
+}
+
+.stat-desc {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #333;
+  
+}
+
+.module-content {
+  max-width: 400px;
+  
+}
+
+.module-title {
+  font-size: 36px;
+  line-height: 42px;
+  font-weight: 500; /* bold */
+  color: #014423;
+  margin-bottom: 20px;
+ 
+}
+
+.module-subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 126%;
+ 
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.btn-explorer {
+  background-color: #FF9500;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+   
+  transition: background-color 0.3s ease;
+}
+.btn-explorer:hover {
+  background-color: #e08600;
+}
+
+.btn-replays {
+  background-color: #0A9446;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+   
+  transition: background-color 0.3s ease;
+}
+
+.btn-replays:hover {
+  background-color: #08793a;
+}
+
+.module-content2 {
+  max-width: 682px;
+  
+}
+
+.stats-subtitle2 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 50px;
+  max-width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+ .trainer-img {
+    transition: transform 0.3s ease;
+  }
+
+  .trainer-img:hover {
+    transform: scale(1.1);
+  }
+
+
+  .story-text {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 60px;
+  color: #1B1B1B;
+  
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.btn-share {
+  background-color: #0A9446;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  
+  transition: background-color 0.3s ease;
+}
+
+.btn-share:hover {
+  background-color: #08753a;
+}
+
+.footer-title {
+  color: #014423;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: #848996;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+  
+
+.footer-legal {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #014423;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-legal:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  margin-left: 30px; /* décalage horizontal */
+}
+
+
+.newsletter-input {
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+}
+
+.newsletter-input:focus {
+  border-color: #009640; /* contour vert */
+  outline: none; /* enlève le bleu par défaut */
+  box-shadow: 0 0 0 2px rgba(0, 150, 64, 0.3); /* optionnel : halo vert autour */
+}
+
+.newsletter-btn {
+  background-color: #F29233;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 30px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: 0.3s ease-in-out;
+}
+
+.newsletter-btn:hover {
+  background-color: #e07f1c;
+  color:#ffffff;
+}

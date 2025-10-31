@@ -1,0 +1,190 @@
+
+.section-sessions {
+  background-color: rgba(107, 191, 89, 0.25); /* #6BBF59 à 25% d’opacité */
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.section-sessions h2 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 600; /* Semibold */
+  font-size: 48px;
+  color: #014423;
+  margin: 0;
+}
+
+.header h2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #014423;
+ 
+}
+.section-title {
+  font-size: 30px;
+  font-weight: bold;
+  color: #014423;
+  font-family: 'Roboto', sans-serif;
+}
+
+.search-bar input {
+  padding-right: 35px;
+}
+
+.search-bar .search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.icon-orange {
+  color: orange;
+}
+
+.form-select,
+.form-control {
+  border: 1px solid #009640;  /* contour vert au repos */
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.form-select:focus,
+.form-control:focus {
+  border-color: #009640;  /* contour vert au focus */
+  box-shadow: 0 0 0 0.2rem rgba(0, 150, 64, 0.25); /* halo vert pâle */
+}
+
+.btn-custom {
+  width: 160.45px; /* Largeur fixe du bouton */
+  height: 53px; /* Hauteur fixe du bouton */
+  font-size: 18px; /* Taille du texte et des icônes */
+  background-color: rgba(0, 150, 64, 0.34); /* Fond vert transparent à 34% d’opacité */
+  border-radius: 5px; /* Coins arrondis de 5 pixels */
+  color: #198754; /* Couleur du texte (vert Bootstrap) */
+  transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out, color 0.2s ease-in-out; /* Animation fluide sur la taille, la couleur du fond et du texte */
+}
+
+.btn-custom i {
+  margin-left: 5px; /* Espace entre le texte et l’icône */
+}
+
+.btn-custom:hover {
+  transform: scale(1.05); /* Agrandit le bouton de 5% au survol */
+  background-color: rgba(0, 150, 64, 0.5); /* Fond vert plus opaque au survol */
+  color: #14532d; /* Texte en vert plus foncé au survol */
+  text-decoration: none; /* Toujours pas de soulignement au survol */
+}
+ /* Conteneur de la pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 40px 0 50px;
+}
+
+/* Style de base pour les boutons de page et flèches */
+.pagination .page-btn,
+.pagination .arrow-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 4px;
+  background-color: rgba(0, 150, 64, 0.2); /* Vert à 20% d'opacité */
+  color: #000;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-align: center;
+  line-height: 40px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Flèches */
+.pagination .arrow-btn {
+  color: #009640;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Bouton actif (page sélectionnée) */
+.pagination .page-btn.active {
+  background-color: #009640;
+  color: #fff;
+}
+
+/* Effet au survol */
+.pagination .page-btn:hover,
+.pagination .arrow-btn:hover {
+  background-color: rgba(0, 150, 64, 0.4);
+}
+
+/* Flèches désactivées */
+.pagination .arrow-btn.disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  .container-principal {
+    flex: 1;
+  }
+ 
+.footer-title {
+  color: #014423;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: #848996;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+
+
+.footer-legal {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #014423;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-legal:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  margin-left: 30px; /* décalage horizontal */
+}

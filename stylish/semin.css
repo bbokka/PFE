@@ -1,0 +1,134 @@
+.section-sessions {
+  background-color: rgba(107, 191, 89, 0.25); /* #6BBF59 à 25% d’opacité */
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.section-sessions h2 {
+  
+  font-weight: 600; /* Semibold */
+  font-size: 48px;
+  color: #014423;
+  margin: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    
+    }
+
+
+ .seminar-title {
+  font-size: 45px;
+  font-weight: bold;
+  color: #014423;
+  line-height: 68px;
+  font-family: 'epilogue', sans-serif;
+  margin-left: 75px;
+}
+
+.seminar-info {
+  font-size: 21px;
+  font-weight: 100;
+  color: #333333;
+  font-family: 'arial';
+}
+
+.seminar-description {
+  font-size: 16px;
+  color: #333333;
+ 
+}
+
+.objectif-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #014423;
+   margin-left: 75px;
+}
+
+.objectif-text {
+  font-size: 16px;
+  color: #333333;
+}
+
+.register-button {
+  font-size: 24px;
+  font-weight: 800;
+  border-radius: 12px;
+  background-color: #00A859;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.register-button:hover {
+  background-color: #008c4a;
+}
+
+  .seminar-group {
+    display: flex;
+    
+    
+    flex-wrap: wrap;
+    gap: 100px; /* ajuste ici comme tu veux */
+    margin-bottom: 30px;
+    margin-left: 75px;
+    
+  }
+.btn-inscrire {
+  margin-left: 65px; /* ajuste la valeur comme tu veux */
+  font-weight: 800;
+  font-size: 24px;
+  border-radius: 12px;
+  border: none;
+}
+
+.footer-title {
+  color: #014423;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: #848996;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+
+
+.footer-legal {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #014423;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-legal:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  margin-left: 30px; /* décalage horizontal */
+}

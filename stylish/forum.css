@@ -1,0 +1,254 @@
+/* Section droite */
+ 
+
+.section-label {
+    background-color: #FCF4EC;
+    border-left: 4px solid #F6A12A;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #F6A12A;
+}
+
+.search-bar input:focus {
+    border-color: #0A9446;
+    box-shadow: 0 0 0 0.2rem rgba(10, 148, 70, 0); /* effet lumineux vert */
+    outline: none; /* enlève le contour bleu par défaut */
+}
+
+.menu-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: #808080;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #000000;
+    text-decoration: none;
+    padding: 8px 10px;
+}
+
+.search-bar input {
+    font-size: 13px;
+}
+
+.question-link {
+    background-color: #FCF4EC;
+    border-left: 4px solid #F6A12A;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 500;
+     color: #F6A12A;
+    
+}
+.vosquestion-link{
+    background-color: #FCF4EC;
+    border-left: 4px solid #F6A12A;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 500;
+     color: #F6A12A;
+    
+}
+
+ 
+
+.question-menu .menu-item img {
+    width: 16px;  /* ajuste la taille de l'icône */
+    height: 16px;
+    margin-right: 8px;
+}
+
+.social-icons i {
+    color: #808080;
+    font-size: 16px;
+}
+
+/* Partie centre */
+.recent-btn {
+    background-color: #0A9446;
+    color: white;
+    font-size: 13px;
+    font-weight: 400;
+    width: 88px;
+    height: 25px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.haut-btn {
+    background-color: #EAEAEA;
+    color: #808080;
+    font-size: 13px;
+    font-weight: 400;
+    width: 67px;
+    height: 25px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.question-card .question-auteur {
+    font-size: 13px;
+    font-weight: 400;
+    color: #000;
+}
+
+.question-card .question-date {
+    font-size: 10px;
+    color: #808080;
+}
+
+.question-card .question-titre {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.question-card .question-texte {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 25px;
+    color: #000000;
+}
+.question-card {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15); /* ombre plus large et douce */
+     
+}
+
+.tag {
+    background-color: #EAEAEA;
+    color: #808080;
+    font-size: 10px;
+    font-weight: 400;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+
+.stat {
+    font-size: 13px;
+    font-weight: 400;
+    color: #000000;
+}
+
+/* Partie gauche */
+.titre-gauche {
+    font-size: 13px;
+    font-weight: 400;
+    color: #000;
+}
+
+.lien-vert {
+    color: #0A9446;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 17px;
+    text-decoration: none;
+    
+}
+
+.lien-vert:hover {
+    text-decoration: underline;
+}
+
+.podcast-title {
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 18px;
+    color: #000;
+}
+
+.podcast-subtitle {
+    font-size: 10px;
+    font-weight: 400;
+    color: #000;
+}
+
+
+#suggestion:focus {
+  border-color: #0A9446;
+  box-shadow: 0 0 0 0.2rem rgba(10, 148, 70, 0 ); /* Effet Bootstrap élégant */
+}
+
+ .form-control:focus,
+  .form-select:focus,
+  textarea:focus {
+    border-color: #0A9446;
+    box-shadow: 0 0 0 0.2rem rgba(10, 148, 70, 0);
+    outline: none;
+  }
+
+  /* Supprimer les hover sur tous les boutons */
+ 
+.btn-image:hover {
+  background-color: #0A9446 !important;
+  color: white !important;
+  box-shadow: none !important;
+  border-color: #0A9446 !important;
+  transform: none !important;
+  opacity: 1 !important;
+  text-decoration: none !important;
+}
+
+.btn-save:hover {
+  background-color: #EAEAEA !important;
+  color: #808080 !important;
+  box-shadow: none !important;
+  border-color: #EAEAEA !important;
+  transform: none !important;
+  opacity: 1 !important;
+  text-decoration: none !important;
+}
+
+.btn-publier:hover {
+  background-color: #F9BF91 !important;
+  color: white !important;
+  box-shadow: none !important;
+  border-color: #F9BF91 !important;
+  transform: none !important;
+  opacity: 1 !important;
+  text-decoration: none !important;
+}
+
+
+.btn-image {
+    background-color: #0A9446;
+    color: white;
+     
+  }
+
+ .btn-save {
+    background-color: #EAEAEA;
+    color: #808080;
+     
+  }
+
+ .btn-publier {
+    background-color: #F9BF91;
+    color: #ffffff;
+    
+  }
+
+  .btn-publier.active {
+    background-color: #F6A12A !important;
+    color: #EAEAEA;
+  }
+
+  .form-select, .form-control {
+    border-radius: 8px;
+  }
+
+  .btn {
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+  }
+
+  i.bi {
+    font-size: 1.2rem;
+  }

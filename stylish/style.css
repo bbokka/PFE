@@ -1,0 +1,281 @@
+
+
+    .webinar-title {
+      font-size: 40px;
+      color: #014423;
+      font-weight: 600;
+    }
+
+    .calendar-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      border-radius: 15px;
+      gap: 40px;
+    }
+
+    .calendar-header {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 10px;
+    }
+
+    .calendar-day {
+      text-align: center;
+      padding: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .calendar-day:hover {
+      background-color: #0096404D;
+    }
+
+    .calendar-day.active {
+      background-color: #0096404D;
+      color: #009640;
+      font-weight: bold;
+    }
+
+    .calendar-nav {
+      cursor: pointer;
+      font-size: 24px;
+      user-select: none;
+      color: #014423;
+    }
+
+    .calendar-title {
+      color: #333333;
+      font-weight: 600;
+    }
+
+    .event-section {
+      flex: 1;
+      max-width: 400px;
+    }
+
+    .event-date {
+      font-size: 20px;
+      font-weight: 600;
+      color: #333333;
+      margin-bottom: 20px;
+    }
+
+    .event-box {
+      background-color: rgba(0, 150, 64, 0.3);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      color: #014423;
+      font-weight: 600;
+    }
+    .calendar-day {
+    padding: 10px;
+    background-color: #f2f2f2;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .calendar-day.active {
+    background-color: rgba(0, 150, 64, 0.3);
+    color: #009640;
+    font-weight: bold;
+  }
+
+  .event-box {
+    background-color: rgba(0, 150, 64, 0.3);
+    padding: 12px;
+    border-radius: 8px;
+    color: #014423;
+    font-weight: 600;
+    font-family: 'Roboto', sans-serif;
+  }
+
+  .hour-label {
+    font-weight: semibold;
+    color: #333333;
+    margin-bottom: 4px;
+  }
+
+  .calendar-nav {
+    cursor: pointer;
+    font-size: 24px;
+    padding: 0 10px;
+    color: #014423;
+  } 
+  .seminar-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+  }
+
+  .seminar-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+
+  .seminar-title {
+    font-family: 'Epilogue', sans-serif;
+    font-weight: 700;
+    color: #333931;
+    font-size: 1.1rem;
+  }
+
+  .seminar-desc {
+    font-family: 'Sora', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    color: #555;
+    margin: 0.5rem 0 1rem;
+  }
+
+  .seminar-info span {
+    font-size: 0.9rem;
+    font-family: 'Sora', sans-serif;
+    font-weight: 400;
+    color: #333333;
+  }
+
+  .fa-solid {
+    color: #009640;
+  }
+    .fa-clock {
+    background-color: #009640;   /* Fond vert */
+    color: white;                /* Aiguilles blanches */
+    border-radius: 50%;          /* Cercle */
+    padding: 6px;                /* Taille interne */
+    font-size: 16px;             /* Ajuste la taille si nécessaire */
+    width: 14px;
+    height: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+   
+  }
+.btn-outline-custom {
+  border: 1px solid #014423;
+  color: #014423;
+  padding: 10px 20px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 40px; /* bouton arrondi */
+}
+
+.btn-outline-custom:hover {
+  background-color: #014423;
+  color: white;
+}
+
+.arrow-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #014423;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #014423;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline-custom:hover .arrow-circle {
+  background-color: white;
+  color: #014423;
+}
+.newsletter-section {
+  margin-top: 50px;
+}
+
+.newsletter-input {
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+}
+
+.newsletter-input:focus {
+  border-color: #009640; /* contour vert */
+  outline: none; /* enlève le bleu par défaut */
+  box-shadow: 0 0 0 2px rgba(0, 150, 64, 0.3); /* optionnel : halo vert autour */
+}
+
+.newsletter-btn {
+  background-color: #F29233;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 30px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: 0.3s ease-in-out;
+}
+
+.newsletter-btn:hover {
+  background-color: #e07f1c;
+  color:#ffffff;
+}
+
+.footer-title {
+  color: #014423;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: #848996;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+
+
+.footer-legal {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #014423;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-legal:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  margin-left: 30px; /* décalage horizontal */
+}
+

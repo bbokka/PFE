@@ -1,0 +1,183 @@
+.section-sessions {
+  background-color: rgba(107, 191, 89, 0.25); /* #6BBF59 à 25% d’opacité */
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.section-sessions h2 {
+  font-weight: 600; /* Semibold */
+  font-size: 48px;
+  color: #014423;
+  margin: 0;
+}
+
+ 
+
+.webinaire-form h2.obligatoire,
+.webinaire-form h2.profile,
+.webinaire-form h2.remerciement {
+  color: #014423;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ✅ Tous les autres h2 par défaut */
+.webinaire-form h2 {
+  color: #333333;
+  font-size: 20px;
+  font-weight: bold;
+}
+.webinaire-form .title {
+  font-size: 30px;
+  font-weight: bold;
+  color: #014423;
+}
+
+/* ✅ Titres spécifiques */
+.webinaire-form .section-title.obligatoire,
+.webinaire-form .section-title.profile,
+.webinaire-form .section-title.remerciement {
+  font-size: 20px;
+  font-weight: bold;
+  color: #014423;
+}
+
+/* ✅ Autres titres par défaut */
+.webinaire-form .section-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.webinaire-form label {
+  color: #333333;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.webinaire-form .description {
+  font-size: 15px;
+  font-weight: normal;
+  color: #333333;
+}
+
+
+
+.webinaire-form input.form-control,
+.webinaire-form select.form-select {
+  border: 1px solid #009640;
+  font-size: 14px;
+  color: #333333;
+}
+
+/* ✅ Bordure verte au focus */
+.webinaire-form input:focus,
+.webinaire-form select:focus,
+.webinaire-form textarea:focus {
+  border-color: #009640 !important;
+  box-shadow: 0 0 0 0.2rem rgba(0, 150, 64, 0.1);
+}
+
+/* ✅ Checkbox vert coché */
+.webinaire-form .form-check-input:checked {
+  background-color: #009640;
+}
+
+/* ✅ Boutons stylés */
+.webinaire-form .inscription-btn,
+.webinaire-form .annuler-btn {
+  width: 198.75px;
+  height: 58.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 9999px;
+  padding: 0 20px;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  
+}
+
+.webinaire-form .inscription-btn {
+  background-color: #0A9446;
+  color: #FFFFFF;
+}
+
+.webinaire-form .annuler-btn {
+  background-color: #FF9500;
+  color: #FFFFFF;
+}
+
+/* ✅ Cercle de flèche */
+.webinaire-form .inscription-btn .arrow,
+.webinaire-form .annuler-btn .arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.webinaire-form .inscription-btn .arrow {
+  background-color: #15A452;
+  margin-left: 50px;
+}
+
+.webinaire-form .annuler-btn .arrow {
+  background-color: #F1A843;
+  margin-left: 70px;
+}
+.footer-title {
+  color: #014423;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: #848996;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+
+
+.footer-legal {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  color: #014423;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-legal:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.social-icon {
+  color: #014423;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  margin-left: 30px; /* décalage horizontal */
+}
